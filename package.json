@@ -1,0 +1,14 @@
+{
+  "name": "nexcura",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "frontend": "wait-on tcp:127.0.0.1:8000 && cd frontend && npm run dev",
+    "backend": "set PYTHONPATH=.&& backend\\venv\\Scripts\\python -m uvicorn backend.main:app --reload",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "wait-on": "^7.2.0"
+  }
+}

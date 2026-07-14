@@ -1,0 +1,23 @@
+{
+  "welcome_message": "Welcome to NexCura. Please choose your preferred language. English, Telugu, Hindi, or Tamil.",
+  "language_selected": "Language set to English.",
+  "login_prompt": "Please look directly at the camera for face recognition, or say PIN login.",
+  "register_prompt": "Please look directly at the camera to register your profile.",
+  "move_left": "Move the camera slightly to the left.",
+  "move_right": "Move the camera slightly to the right.",
+  "move_closer": "Move the prescription closer to the camera.",
+  "move_back": "Move the prescription further back.",
+  "hold_still": "Perfect alignment. Hold still.",
+  "lighting_low": "Warning: The lighting is too low. Please move to a brighter area.",
+  "prescription_detected": "Prescription detected. Processing.",
+  "capture_success": "Image captured successfully. Processing your prescription details.",
+  "login_success": "Login successful. Welcome to your NexCura dashboard.",
+  "face_not_detected": "Face not detected. Please try again or say PIN login for fallback.",
+  "history_prompt": "You have no scanned history. Say Scan Prescription to start, or say Help for options.",
+  "emergency_prompt": "If this is a medical emergency, please call your local emergency services immediately.",
+  "dashboard_prompt": "Dashboard loaded. Say scan prescription, view history, or change language.",
+  "pin_prompt": "Please enter your four digit PIN on the screen. I will read out each digit as you press it.",
+  "pin_confirm": "Confirm PIN entry, or say retry.",
+  "error_retry": "Something went wrong. Please try again.",
+  "doctor_consult": "Please consult a healthcare professional for verification."
+}

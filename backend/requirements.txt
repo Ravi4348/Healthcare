@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+pydantic-settings
+requests
+easyocr
+opencv-python-headless
+faster-whisper
+pyttsx3
+silero-vad
+python-multipart
